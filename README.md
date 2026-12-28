@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="avatar.png" width="132" alt="Cyberninja" />
+<img src="cyberninja.png" width="132" alt="Cyberninja" />
 
 # Cyberninja The Ravipal
 
